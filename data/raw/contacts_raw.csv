@@ -1,0 +1,576 @@
+contact_id,first_name,last_name,email,phone,company,country,city,signup_date,job_title,status
+C0174,DANIELA,López,daniela.lópez6@empresa.co,(320) 696-9981,Hooli,US,Austin,07/17/2023,Analyst,Active
+C0016,Juan,Pérez,juan.pérez67@hotmail.com,3241483086,Umbrella Foods,Spain,Barcelona,10/11/2023,Analyst,
+C0135,sofía,Díaz,sofía.díaz20@empresa.co,(318) 422-7932,Hooli,USA,Miami,2022-03-21,Director,ACTIVE
+C0464,Isabella,López,  isabella.lópez68@acme.com ,,Acme Ltd,México,Monterrey,03/26/2024,Consultant,Inactive 
+C0258,Andrés,Gómez,andrés.gómez87@yahoo.com,(315) 462-2119,vandelay imports,Spain,,08/02/2023,Consultant,Pending
+C0494,Santiago,Sánchez,santiago.sánchez83@empresa.co,(300) 425-4209,Initech SA,Mexico,CDMX,30/08/2024,Manager,active
+C0204,Daniel,Pérez,daniel.pérez46@outlook.com,(313) 842-7538,stark logistics,CO,Bogotá,2023-09-08,Assistant,Pending
+C0222,JUAN,Castro,juan.castro90@hotmail.com,,Acme Ltd,Colombia,Medellín,25-May-2023,Assistant,active
+C0240,MARÍA,Castro,  maría.castro57@gmail.com ,(319) 808-9081,Vandelay Imports,ES,,2023-08-23,Manager,Active
+C0129,MARÍA,Gómez,maría.gómez50@empresa.co,319.875.4797,Cyberdyne,U.S.A.,Houston,28/08/2024,,Inactive 
+C0379,felipe,Torres,felipe.torres31@empresa.co,308.703.8446,Acme Ltd,Spain,Madrid,25/03/2023,,Active
+C0388,lucía,Martínez,lucía.martínez95@acme.com,3151477095,Initech SA,CO,Barranquilla,04/08/2024,Coordinator,ACTIVE
+C0515,Diego,Díaz,diego.díaz44@yahoo.com,,Initech SA,COLOMBIA,Barranquilla,06/19/2023,Coordinator,Active
+C0078,Lucía,Mendoza,lucía.mendoza41acme.com,313.653.2724,Initech SA,U.S.A.,Austin,13/04/2024,Consultant,Inactive 
+C0465,daniel,Sánchez,daniel.sánchez70@hotmail.com,(316) 739-9812,Umbrella Foods,colombia,Bogotá,26-Apr-2022,,
+C0472,Nicolás,Vargas,nicolás.vargas10@hotmail.com,310.573.5709,Hooli,United States,Miami,08/12/2022,Consultant,Inactive
+C0083,TOMÁS,Vargas,tomás.vargas38@empresa.co,(315) 157-0517,Acme Ltd,Col.,,2024-06-17,Head of Operations,Active
+C0470,Felipe,Pérez,felipe.pérez47@outlook.com,,Soylent Co,Peru,Lima,17-May-2024,Director,ACTIVE
+C0538,FELIPE,Martínez,felipe.martínez41@yahoo.com,+57 320 677 2990,Hooli,USA,,02/16/2022,Coordinator,Active
+C0175,Ana,Sánchez,ana.sánchez4@hotmail.com,3142104043,Hooli,Spain,Barcelona,23-Jun-2022,Coordinator,
+C0558,sofía,Herrera,SOFÍA.HERRERA53@EMPRESA.CO,,Umbrella Foods,United States,Houston,2023-11-17,Director,Inactive
+C0030,VALENTINA,Herrera,valentina.herrera52@yahoo.com,,Vandelay Imports,Perú,Arequipa,05/23/2024,Consultant,Inactive
+C0350,Santiago,Mendoza,santiago.mendoza85@acme.com,3089190800,Soylent Co,Perú,Arequipa,2023-07-16,Manager,Active
+C0508,nicolás,Herrera,,317.161.6077,Cyberdyne,España,Madrid,02-Nov-2023,Head of Operations,ACTIVE
+C0080,LAURA,Gómez,laura.gómez21@empresa.co,,Soylent Co,CO,Barranquilla,2023-08-26,Head of Operations,Active
+C0229,laura,Mendoza,laura.mendoza19@acme.com,,Stark Logistics,ES,Barcelona,04-May-2022,Consultant,active
+C0420,Nicolás,Torres,nicolás.torres1@yahoo.com,+57 324 798 6480,Globex Corp,ES,Barcelona,03/11/2022,,ACTIVE
+C0442,Ana,Sánchez,ana.sánchez16@gmail.com,3165265696,initech sa,México,Monterrey,08/14/2022,Assistant,active
+C0098,ISABELLA,Vargas,ISABELLA.VARGAS1@GMAIL.COM,(301) 725-5821,Vandelay Imports,CO,Bogotá,14-Jul-2024,Coordinator,Inactive 
+C0071,Valentina,Herrera,valentina.herrera68@empresa.co,(325) 802-8364,Umbrella Foods,CO,Bogotá,04/09/2024,Consultant,active
+C0559,MATEO,Martínez,  mateo.martínez17@hotmail.com ,(323) 537-9896,Initech SA,Mexico,,2022-08-17,Analyst,ACTIVE
+C0524,Santiago,Rodríguez,SANTIAGO.RODRÍGUEZ46@EMPRESA.CO,+57 309 486 8389,Vandelay Imports,ES,Barcelona,21/04/2023,Coordinator,Active
+C0180,ANDRÉS,Gómez,andrés.gómez76@outlook.com,313.130.7583,Umbrella Foods,ES,Madrid,01/13/2022,Consultant,ACTIVE
+C0232,felipe,Vargas,felipe.vargas61@outlook.com,(323) 594-9440,Hooli,US,Houston,2023-09-22,Analyst,
+C0555,Mateo,Rodríguez,mateo.rodríguez87@hotmail.com,,"Wayne, Health",US,Miami,29-Aug-2022,Manager,Inactive
+C0007,daniel,Gómez,daniel.gómez58@gmail.com,,wayne health,colombia,Medellín,17/11/2022,Head of Operations,Pending
+C0058,Daniela,Vargas,daniela.vargas50@outlook.com,317.116.8113,Soylent Co,CO,Medellín,23-Mar-2024,Director,Active
+C0358,Andrés,Mendoza,andrés.mendoza81@empresa.co,,Wayne Health,USA,Austin,01/06/2022,Coordinator,Inactive 
+C0565,ana,Mendoza,ANA.MENDOZA45@HOTMAIL.COM,3281959950,Soylent Co,USA,Houston,08/19/2024,Manager,Inactive 
+C0106,Lucía,Rojas,lucía.rojas2@hotmail.com,(318) 665-3373,Initech SA,PE,,01-Jul-2024,Head of Operations,
+C0543,lucía,Rodríguez,lucía.rodríguez5@yahoo.com,321.817.9073,Initech SA,PE,Arequipa,03/03/2022,Manager,ACTIVE
+C0467,María,Moreno,MARÍA.MORENO68@HOTMAIL.COM,(311) 544-5396,Wayne Health,U.S.A.,Miami,12-Oct-2022,Head of Operations,Pending
+C0266,Santiago,Ramírez,santiago.ramírez78@outlook.com,,Soylent Co,US,Houston,2023-03-07,Head of Operations,Pending
+C0546,Carlos,Pérez,CARLOS.PÉREZ97@ACME.COM,318.534.7625,Cyberdyne,Peru,Arequipa,29-Jan-2024,Director,active
+C0432,PAULA,Díaz,paula.díaz86@acme.com,,Cyberdyne,US,Austin,25-May-2022,Consultant,active
+C0495,FELIPE,López,felipe.lópez65@hotmail.com,326.225.3213,cyberdyne,Spain,Madrid,24/01/2022,Manager,Inactive
+C0368,CARLOS,Vargas,carlos.vargas28@outlook.com,313.166.0201,hooli,España,Barcelona,2022-09-01,Manager,
+C0343,Diego,García,diego.garcía38@empresa.co,310.738.6162,umbrella foods,CO,Bogotá,2022-06-02,Head of Operations,Pending
+C0500,Felipe,Torres,felipe.torres5@acme.com,3094087863,cyberdyne,España,Madrid,11-Jan-2022,Head of Operations,ACTIVE
+C0185,Andrés,Díaz,andrés.díaz31@yahoo.com,310.113.8952,"Globex, Corp",Mexico,CDMX,03/02/2024,Coordinator,ACTIVE
+C0264,Laura,Moreno,,,Soylent Co,España,Madrid,25-Jul-2024,Head of Operations,Active
+C0366,JUAN,López,  juan.lópez91@acme.com ,313.571.4604,Hooli,Mexico ,Guadalajara,30-Jul-2022,Manager,Active
+C0226,SANTIAGO,Herrera,santiago.herrera89@empresa.co,+57 314 413 2716,"Soylent, Co",Peru,,2024-02-08,Analyst,active
+C0526,Daniela,García,DANIELA.GARCÍA54@YAHOO.COM,(321) 649-4543,Vandelay Imports,colombia,,05-May-2023,,Inactive 
+C0250,Felipe,López,felipe.lópez11@outlook.com,,Cyberdyne,ES,Madrid,10/14/2022,Manager,Inactive
+C0231,paula,Pérez,paula.pérez77@hotmail.com,+57 306 127 7076,Cyberdyne,ES,Madrid,16/05/2022,Consultant,Pending
+C0542,andrés,Mendoza,  andrés.mendoza24@yahoo.com ,,"Stark, Logistics",Spain,Madrid,29/12/2022,,Inactive 
+C0367,Sofía,Castro,sofía.castro34@yahoo.com,,Cyberdyne,USA,,12-May-2024,Coordinator,ACTIVE
+C0313,ANA,Rojas,ana.rojas28@gmail.com,324.438.5128,Globex Corp,ES,Madrid,24-Nov-2023,Consultant,Inactive
+C0443,Nicolás,Herrera,,317.161.6077,Cyberdyne,España,Madrid,02-Nov-2023,Head of Operations,ACTIVE
+C0148,Santiago,Gómez,santiago.gómez3@empresa.co,+57 306 652 7997,Acme Ltd,Colombia,Barranquilla,29-Mar-2023,Consultant,active
+C0360,PAULA,Castro,paula.castro84@hotmail.com,(323) 980-9982,Cyberdyne,ES,,17/09/2022,Coordinator,ACTIVE
+C0206,VALENTINA,Díaz,valentina.díaz85@yahoo.com,3242986881,"Soylent, Co",United States,,02/14/2024,,ACTIVE
+C0509,DANIELA,Sánchez,daniela.sánchez4@empresa.co,311.847.4173,Hooli,Mexico,,12/01/2024,Consultant,Active
+C0042,Sofía,López,sofía.lópez46@gmail.com,+57 327 964 8467,"Acme, Ltd",México,Guadalajara,2022-06-22,Coordinator,ACTIVE
+C0050,Daniela,Gómez,daniela.gómez88empresa.co,(310) 962-0781,Soylent Co,US,Austin,08/28/2024,Assistant,
+C0502,Lucía,Vargas,lucía.vargas51@yahoo.com,,Vandelay Imports,CO,Cali,07/01/2024,Manager,Pending
+C0339,Carlos,López,carlos.lópez39@yahoo.com,,Cyberdyne,MX,CDMX,2024-01-24,,Active
+C0172,Carlos,Moreno,carlos.moreno79gmail.com,,Umbrella Foods,Mexico ,Guadalajara,24-Jun-2022,,
+C0195,Tomás,García,tomás.garcía63@yahoo.com,,Stark Logistics,España,Barcelona,08/19/2022,Analyst,ACTIVE
+C0327,felipe,Torres,  felipe.torres5@yahoo.com ,329.180.6339,Wayne Health,COLOMBIA,Cali,23/07/2024,Manager,
+C0380,Diego,Sánchez,diego.sánchez29@acme.com,3218656320,Umbrella Foods,PE,Lima,03/23/2023,Assistant,Pending
+C0365,Daniel,Gómez,daniel.gómez27@yahoo.com,(319) 323-8260,Umbrella Foods,Col.,Cali,2024-08-30,Assistant,ACTIVE
+C0133,Isabella,Herrera,isabella.herrera31@yahoo.com,,Hooli,Col.,Bogotá,2022-10-22,Manager,Active
+C0486,Felipe,Ramírez,felipe.ramírez26@empresa.co,,Soylent Co,ES,Madrid,2024-07-11,Coordinator,Inactive 
+C0547,Daniel,Gómez,daniel.gómez27@yahoo.com,(319) 323-8260,Umbrella Foods,Col.,,2024-08-30,Assistant,ACTIVE
+C0314,Andrés,Herrera,andrés.herrera85@yahoo.com,,"Vandelay, Imports",USA,Austin,08/25/2024,Head of Operations,ACTIVE
+C0019,Santiago,Herrera,santiago.herrera87@empresa.co,+57 302 788 7688,Acme Ltd,ES,Barcelona,03/28/2022,Assistant,ACTIVE
+C0279,Santiago,Martínez,santiago.martínez98@yahoo.com,3007008950,Cyberdyne,Perú,Arequipa,02/17/2023,Analyst,
+C0357,Lucía,García,lucía.garcía33@empresa.co,,Cyberdyne,Col.,,2022-04-08,Head of Operations,active
+C0124,CAMILA,Mendoza,CAMILA.MENDOZA7@EMPRESA.CO,(326) 910-2332,"Soylent, Co",ES,Barcelona,18-Mar-2023,Coordinator,Inactive
+C0123,Ana,Castro,ana.castro68@gmail.com,3254260812,Vandelay Imports,Peru,Lima,10-Sep-2023,Coordinator,active
+C0429,Diego,Díaz,diego.díaz44@yahoo.com,(314) 586-5886,Initech SA,COLOMBIA,Barranquilla,06/19/2023,Coordinator,Active
+C0411,Sofía,Rodríguez,sofía.rodríguez38@hotmail.com,314.593.3736,Soylent Co,Mexico,Monterrey,24/10/2023,Coordinator,Inactive
+C0199,Andrés,Martínez,andrés.martínez60@hotmail.com,3198936644,Acme Ltd,USA,,03-Jun-2024,Director,Pending
+C0408,Paula,García,paula.garcía65@gmail.com,+57 323 424 1037,"Soylent, Co",Perú,Arequipa,08/21/2022,Assistant,Active
+C0227,tomás,Rojas,tomás.rojas36@yahoo.com,,Initech SA,Spain,Madrid,09/08/2023,Assistant,Active
+C0535,Daniel,Vargas,daniel.vargas29@gmail.com,,Umbrella Foods,United States,,03/11/2023,Consultant,
+C0249,Lucía,Rodríguez,lucía.rodríguez5@yahoo.com,321.817.9073,Initech SA,PE,Arequipa,03/03/2022,Manager,ACTIVE
+C0352,ANA,Gómez,ana.gómez61@gmail.com,3169132018,Vandelay Imports,Mexico ,Guadalajara,18-Feb-2024,Consultant,active
+C0100,Andrés,Castro,andrés.castro81@gmail.com,+57 301 945 6398,Umbrella Foods,Spain,Barcelona,19-Mar-2024,Assistant,active
+C0382,sofía,Herrera,sofía.herrera41@yahoo.com,,Hooli,colombia,Cali,07/09/2023,Assistant,Inactive
+C0177,Paula,Ramírez,paula.ramírez34@acme.com,315.534.8061,Initech SA,colombia,Barranquilla,03/12/2024,Manager,active
+C0389,Diego,Castro,diego.castro83@yahoo.com,,Wayne Health,PE,Arequipa,25/06/2024,Head of Operations,ACTIVE
+C0445,Laura,Moreno,laura.moreno16@gmail.com,3142342778,umbrella foods,U.S.A.,Austin,01/04/2024,Assistant,ACTIVE
+C0478,JUAN,Mendoza,,3034187243,Cyberdyne,México,CDMX,2022-12-15,,ACTIVE
+C0435,Felipe,Moreno,felipe.moreno55@outlook.com,,acme ltd,España,Madrid,22-Jan-2023,Director,
+C0274,Nicolás,Moreno,nicolás.moreno55@outlook.com,+57 325 428 8981,"Vandelay, Imports",MX,Guadalajara,12-Apr-2024,Assistant,Inactive 
+C0067,Carlos,Vargas,carlos.vargas72@outlook.com,+57 316 235 7162,Acme Ltd,U.S.A.,Austin,10-Feb-2022,Head of Operations,active
+C0458,Nicolás,Gómez,nicolás.gómez24acme.com,+57 324 590 2797,Acme Ltd,COLOMBIA,Medellín,2022-11-19,Assistant,ACTIVE
+C0241,Andrés,Castro,andrés.castro80@acme.com,(300) 248-1194,Stark Logistics,PE,Lima,2022-11-25,Coordinator,Pending
+C0134,Paula,Mendoza,paula.mendoza87@acme.com,3246408787,Umbrella Foods,Spain,Barcelona,03/28/2022,Head of Operations,Inactive
+C0295,DIEGO,Pérez,  diego.pérez8@acme.com ,3062180021,Initech SA,Perú,Lima,11/06/2023,Head of Operations,Inactive 
+C0451,Diego,Martínez,diego.martínez23@gmail.com,,Hooli,COLOMBIA,Bogotá,07-May-2024,Assistant,Pending
+C0397,Mateo,López,mateo.lópez57@acme.com,(329) 451-8934,"Soylent, Co",U.S.A.,Austin,16-May-2024,Coordinator,Active
+C0011,Valentina,Moreno,valentina.moreno40@empresa.co,304.878.3206,Soylent Co,Spain,Barcelona,03/05/2022,Assistant,
+C0325,NICOLÁS,Díaz,  nicolás.díaz46@hotmail.com ,3275191232,Soylent Co,COLOMBIA,Bogotá,03/09/2023,Head of Operations,Inactive
+C0513,tomás,Rodríguez,tomás.rodríguez92@gmail.com,(326) 693-8184,wayne health,USA,,2024-04-17,Analyst,Active
+C0272,Diego,Rojas,diego.rojas96@gmail.com,+57 314 877 3884,Stark Logistics,México,Monterrey,06/19/2023,Consultant,active
+C0450,SANTIAGO,Sánchez,santiago.sánchez37@acme.com,308.949.0102,Hooli,ES,Barcelona,15-Jun-2022,,Inactive
+C0238,Mateo,Rodríguez,mateo.rodríguez87@hotmail.com,(311) 758-0536,"Wayne, Health",US,Miami,29-Aug-2022,Manager,Inactive
+C0182,Santiago,Ramírez,santiago.ramírez68@outlook.com,,Stark Logistics,Spain,,24-Sep-2023,Assistant,Inactive
+C0381,SOFÍA,Sánchez,sofía.sánchez8@yahoo.com,+57 312 278 7136,Initech SA,México,Guadalajara,06/10/2023,Analyst,Inactive
+C0491,Mateo,Gómez,mateo.gómez63@acme.com,,Hooli,Perú,Lima,19/02/2022,Analyst,Pending
+C0425,felipe,Martínez,felipe.martínez18@outlook.com,+57 303 658 8258,cyberdyne,United States,Austin,04/08/2022,Coordinator,Inactive
+C0198,DANIEL,Moreno,  daniel.moreno22@gmail.com ,,"Wayne, Health",PE,Lima,06/22/2023,Consultant,Active
+C0125,DANIEL,Rodríguez,daniel.rodríguez25@hotmail.com,329.801.9261,Vandelay Imports,Colombia,Bogotá,02/03/2024,Head of Operations,ACTIVE
+C0009,María,Rodríguez,maría.rodríguez4@gmail.com,+57 314 855 2102,Cyberdyne,US,Austin,07-Jun-2022,Analyst,Inactive
+C0507,VALENTINA,Díaz,VALENTINA.DÍAZ85@YAHOO.COM,3242986881,"Soylent, Co",United States,,02/14/2024,,ACTIVE
+C0312,NICOLÁS,López,nicolás.lópez49@empresa.co,+57 308 152 9948,soylent co,Mexico ,Monterrey,06-Feb-2023,Consultant,Inactive 
+C0334,Mateo,Castro,mateo.castro23@yahoo.com,309.355.0549,Vandelay Imports,México,Guadalajara,03/19/2022,Assistant,
+C0545,ana,García,  ana.garcía85@yahoo.com ,3008320470,soylent co,colombia,Bogotá,2023-05-30,,ACTIVE
+C0049,NICOLÁS,Rojas,nicolás.rojas69@acme.com,324.683.2336,Acme Ltd,México,Guadalajara,24-Apr-2024,Analyst,ACTIVE
+C0056,Tomás,Pérez,tomás.pérez79@acme.com,(314) 793-5849,Cyberdyne,MX,Monterrey,2023-01-02,Assistant,ACTIVE
+C0285,DANIELA,Sánchez,daniela.sánchez4@empresa.co,311.847.4173,Hooli,Mexico,CDMX,12/01/2024,Consultant,Active
+C0410,Camila,Díaz,camila.díaz2@hotmail.com,316.788.7629,soylent co,España,,14-Mar-2023,Director,Active
+C0283,ANDRÉS,Pérez,andrés.pérez46@yahoo.com,+57 312 117 8083,Vandelay Imports,España,Madrid,16-Jan-2022,Head of Operations,active
+C0234,CARLOS,Castro,carlos.castro60@hotmail.com,(310) 356-8634,Stark Logistics,ES,Barcelona,04/24/2022,Assistant,Pending
+C0321,Juan,Martínez,juan.martínez55@outlook.com,+57 304 377 8556,Acme Ltd,España,Madrid,17/12/2023,Head of Operations,ACTIVE
+C0468,MATEO,Martínez,  mateo.martínez17@hotmail.com ,(323) 537-9896,Initech SA,Mexico,Guadalajara,2022-08-17,Analyst,ACTIVE
+C0218,Juan,Rojas,juan.rojas96@hotmail.com,3268854920,Soylent Co,US,,27-Jun-2022,Manager,Active
+C0356,Daniela,Rodríguez,daniela.rodríguez39@yahoo.com,,"Umbrella, Foods",España,Barcelona,29/08/2023,Coordinator,
+C0444,camila,Herrera,camila.herrera26@gmail.com,3078140636,Globex Corp,Colombia,Medellín,21/12/2022,Assistant,active
+C0489,Diego,Torres,diego.torres64@hotmail.com,324.503.2072,Wayne Health,ES,Madrid,09/18/2023,Assistant,ACTIVE
+C0548,PAULA,Pérez,paula.pérez65@hotmail.com,+57 314 383 3938,Initech SA,España,,04/08/2023,Analyst,
+C0449,Andrés,Torres,andrés.torres98@empresa.co,3141384083,Umbrella Foods,ES,Barcelona,2024-02-14,,Inactive
+C0053,Daniel,López,daniel.lópez71@hotmail.com,(319) 403-8664,Globex Corp,México,Guadalajara,2023-07-18,,
+C0505,sofía,Herrera,SOFÍA.HERRERA41@YAHOO.COM,,Hooli,colombia,Cali,07/09/2023,Assistant,Inactive
+C0190,Andrés,García,andrés.garcía84@gmail.com,,Stark Logistics,Mexico ,Monterrey,13-Mar-2024,Coordinator,Pending
+C0221,ANA,García,  ana.garcía85@yahoo.com ,3008320470,soylent co,colombia,Bogotá,2023-05-30,,ACTIVE
+C0160,DANIEL,López,daniel.lópez90@hotmail.com,329.632.7109,Initech SA,España,Barcelona,02/02/2022,Consultant,ACTIVE
+C0252,Sofía,Torres,sofía.torres14@yahoo.com,+57 307 319 6013,Globex Corp,Colombia,Barranquilla,01-Feb-2024,,active
+C0074,Carlos,Castro,carlos.castro68@outlook.com,+57 317 987 6283,Globex Corp,US,Houston,2022-11-09,,active
+C0572,Valentina,Sánchez,VALENTINA.SÁNCHEZ37@EMPRESA.CO,,Globex Corp,España,Barcelona,07/18/2023,Director,active
+C0324,VALENTINA,Díaz,valentina.díaz41@gmail.com,327.333.0138,Soylent Co,Col.,Barranquilla,12/06/2022,Coordinator,Pending
+C0224,Juan,López,juan.lópez19@gmail.com,3125386091,Cyberdyne,Mexico,Guadalajara,15-May-2022,Manager,Inactive 
+C0534,María,Rodríguez,maría.rodríguez38@acme.com,(310) 475-3850,Stark Logistics,ES,,05/09/2022,,Inactive
+C0168,Carlos,Pérez,carlos.pérez97@acme.com,318.534.7625,Cyberdyne,Peru,Arequipa,29-Jan-2024,Director,active
+C0362,Paula,Ramírez,paula.ramírez27@outlook.com,(311) 741-2166,Globex Corp,US,Austin,2023-04-27,Assistant,Pending
+C0471,CAMILA,Moreno,camila.moreno26@hotmail.com,3282149344,Soylent Co,Colombia,,04/12/2023,Consultant,Inactive 
+C0023,Valentina,Díaz,valentina.díaz16@empresa.co,(305) 864-9300,Globex Corp,colombia,,07/03/2024,Assistant,ACTIVE
+C0108,Santiago,Díaz,santiago.díaz86@yahoo.com,,Globex Corp,US,Miami,11-Jul-2022,Assistant,
+C0296,Laura,Vargas,laura.vargas29@hotmail.com,+57 313 970 3525,Initech SA,Spain,Barcelona,02/03/2022,Assistant,Inactive 
+C0079,VALENTINA,Martínez,valentina.martínez88@yahoo.com,314.476.1205,Initech SA,United States,Austin,11/06/2023,Manager,Active
+C0347,Laura,Ramírez,laura.ramírez14@yahoo.com,+57 323 589 8538,Initech SA,Col.,Bogotá,04/04/2023,,Pending
+C0299,Paula,Ramírez,paula.ramírez79@acme.com,+57 320 772 1423,Globex Corp,Spain,Barcelona,06-Nov-2023,Assistant,active
+C0501,daniela,Rodríguez,daniela.rodríguez60@empresa.co,314.565.9701,Soylent Co,Spain,Barcelona,10/01/2022,Analyst,Active
+C0340,Daniela,Sánchez,daniela.sánchez15@gmail.com,319.616.8004,"Wayne, Health",United States,Austin,2022-01-27,Consultant,ACTIVE
+C0530,JUAN,Vargas,juan.vargas18@yahoo.com,,Initech SA,Peru,Arequipa,16/08/2024,Head of Operations,active
+C0414,Santiago,Rodríguez,santiago.rodríguez46@empresa.co,+57 309 486 8389,Vandelay Imports,ES,Barcelona,21/04/2023,Coordinator,Active
+C0407,Sofía,Ramírez,sofía.ramírez23@yahoo.com,,Cyberdyne,Spain,Barcelona,14-Oct-2022,Assistant,ACTIVE
+C0447,Andrés,Rodríguez,ANDRÉS.RODRÍGUEZ60@ACME.COM,3005211981,Acme Ltd,Peru,Lima,16-Feb-2024,Analyst,
+C0169,Valentina,Martínez,,,Stark Logistics,US,Austin,13-Dec-2023,,Active
+C0539,lucía,Rodríguez,lucía.rodríguez24@acme.com,+57 315 849 2939,Initech SA,USA,Houston,03/23/2022,Head of Operations,active
+C0400,Valentina,Torres,VALENTINA.TORRES25@ACME.COM,(312) 879-7093,Initech SA,Colombia,Bogotá,02/21/2024,,Inactive
+C0203,Ana,Gómez,ana.gómez36@hotmail.com,(302) 553-6274,Stark Logistics,CO,Bogotá,05/15/2022,Assistant,Active
+C0265,LAURA,Martínez,,3002524964,"Umbrella, Foods",colombia,Cali,01/05/2024,Director,Active
+C0496,Andrés,López,andrés.lópez30@outlook.com,+57 308 690 8769,hooli,Perú,,16/08/2024,,Pending
+C0326,María,Moreno,maría.moreno47@hotmail.com,315.197.9850,acme ltd,Col.,Bogotá,2023-07-06,Manager,Active
+C0453,Tomás,Gómez,tomás.gómez7@acme.com,,Globex Corp,U.S.A.,Houston,02/08/2024,Consultant,Inactive
+C0510,Mateo,Sánchez,mateo.sánchez93@gmail.com,323.827.0546,Hooli,Peru,,09/30/2023,Coordinator,ACTIVE
+C0300,Santiago,Castro,santiago.castro94@yahoo.com,315.895.6980,Vandelay Imports,México,Guadalajara,12-May-2024,Analyst,ACTIVE
+C0292,Ana,Castro,ana.castro92@yahoo.com,(326) 538-4437,Globex Corp,Mexico,Monterrey,2024-06-16,Assistant,Active
+C0216,Valentina,García,valentina.garcía52@empresa.co,328.711.6949,Vandelay Imports,CO,Cali,2022-12-25,Head of Operations,Inactive
+C0031,SANTIAGO,Pérez,santiago.pérez98@hotmail.com,,"Umbrella, Foods",México,,06/05/2023,Manager,Inactive 
+C0116,Paula,Martínez,paula.martínez43@outlook.com,,Acme Ltd,PE,Lima,06/24/2022,Manager,Inactive
+C0344,Daniel,Díaz,daniel.díaz54@empresa.co,3266113922,"Globex, Corp",Mexico ,,22/03/2023,Director,
+C0093,Laura,Torres,laura.torres57@empresa.co,3144523740,Vandelay Imports,Colombia,Cali,06/12/2022,Coordinator,ACTIVE
+C0122,juan,Mendoza,  juan.mendoza88@yahoo.com ,+57 311 639 0103,Vandelay Imports,United States,Houston,29-Jan-2024,Consultant,Pending
+C0525,sofía,Díaz,sofía.díaz20@empresa.co,(318) 422-7932,Hooli,USA,Miami,2022-03-21,Director,ACTIVE
+C0191,TOMÁS,Díaz,tomás.díaz96@hotmail.com,3136644979,Soylent Co,US,Austin,06/24/2022,Coordinator,Pending
+C0364,Andrés,Martínez,andrés.martínez6@acme.com,324.163.6589,Hooli,PE,Arequipa,05/21/2023,Consultant,Pending
+C0013,NICOLÁS,Gómez,NICOLÁS.GÓMEZ22@EMPRESA.CO,+57 305 411 2092,Stark Logistics,Peru,Lima,2022-06-15,Assistant,ACTIVE
+C0064,Sofía,Sánchez,sofía.sánchez9@empresa.co,,Umbrella Foods,colombia,Medellín,05/01/2023,Director,ACTIVE
+C0096,LAURA,Pérez,laura.pérez50@outlook.com,+57 319 940 4372,Stark Logistics,U.S.A.,Miami,03/17/2023,Director,Pending
+C0101,Diego,Sánchez,diego.sánchez73@empresa.co,(306) 980-0393,Stark Logistics,MX,Guadalajara,2023-06-05,Director,ACTIVE
+C0303,Laura,García,laura.garcía63@empresa.co,,Wayne Health,PE,Lima,2024-07-05,Coordinator,
+C0001,Juan,Vargas,juan.vargas29@gmail.com,,"Vandelay, Imports",US,Austin,2023-09-21,Coordinator,Active
+C0081,Camila,López,camila.lópez30@gmail.com,322.675.3232,Umbrella Foods,Perú,Arequipa,2023-04-27,Manager,Inactive
+C0207,Paula,Pérez,paula.pérez38@acme.com,310.363.7796,Stark Logistics,España,Madrid,14-Apr-2022,Consultant,ACTIVE
+C0541,Laura,García,LAURA.GARCÍA63@EMPRESA.CO,,Wayne Health,PE,Lima,2024-07-05,Coordinator,
+C0057,TOMÁS,Ramírez,tomás.ramírez44@acme.com,321.664.4520,Globex Corp,PE,Arequipa,09-Jun-2024,,
+C0055,Andrés,García,andrés.garcía34@outlook.com,+57 311 479 8871,Cyberdyne,US,Miami,28/09/2022,Consultant,Inactive
+C0294,Daniel,Ramírez,daniel.ramírez48@hotmail.com,(313) 901-6005,Initech SA,colombia,Bogotá,21/06/2022,Coordinator,Pending
+C0361,lucía,Herrera,lucía.herrera20@gmail.com,,Umbrella Foods,United States,Austin,12/31/2023,,Active
+C0208,Carlos,Torres,carlos.torres23@outlook.com,+57 317 682 3940,Stark Logistics,PE,Arequipa,07/01/2022,Head of Operations,Inactive
+C0371,PAULA,Gómez,paula.gómez1@outlook.com,(305) 737-7094,Hooli,MX,CDMX,12/08/2024,Assistant,Inactive
+C0448,Felipe,Rojas,FELIPE.ROJAS43@GMAIL.COM,(307) 890-4613,Stark Logistics,US,Houston,15-Apr-2023,Director,Active
+C0235,Ana,Vargas,ana.vargas7@hotmail.com,3033626469,Hooli,Mexico ,Monterrey,04/04/2023,Consultant,Inactive
+C0394,Santiago,Díaz,santiago.díaz21@hotmail.com,3107914683,umbrella foods,Spain,Barcelona,11/25/2023,Consultant,
+C0427,Nicolás,Pérez,nicolás.pérez64@gmail.com,,Vandelay Imports,Mexico ,Guadalajara,03/11/2023,Consultant,Inactive 
+C0557,santiago,Gómez,santiago.gómez14@empresa.co,(328) 121-0969,Wayne Health,México,CDMX,09/18/2024,Manager,Inactive 
+C0488,Camila,Díaz,camila.díaz68@empresa.co,+57 323 510 4058,Cyberdyne,U.S.A.,Miami,02/01/2023,Manager,Inactive 
+C0188,Felipe,Herrera,felipe.herrera65@outlook.com,3024416477,Soylent Co,España,Madrid,03/08/2023,Analyst,
+C0066,NICOLÁS,García,nicolás.garcía81@gmail.com,304.937.0365,Acme Ltd,España,Madrid,24-Nov-2023,Head of Operations,Pending
+C0117,Valentina,Rodríguez,valentina.rodríguez31@hotmail.com,(313) 100-7647,hooli,Perú,Lima,09/24/2023,Manager,active
+C0282,Laura,Vargas,laura.vargas39@outlook.com,301.651.6099,Acme Ltd,Perú,Lima,06/05/2022,Head of Operations,ACTIVE
+C0060,DANIEL,Ramírez,daniel.ramírez10@gmail.com,,Hooli,Colombia,Medellín,25-Jul-2023,Head of Operations,active
+C0554,Tomás,Martínez,TOMÁS.MARTÍNEZ79@ACME.COM,,Soylent Co,US,Houston,2022-02-08,Coordinator,Inactive 
+C0248,carlos,Torres,carlos.torres46@gmail.com,(311) 878-6700,vandelay imports,Mexico ,Monterrey,19-May-2024,Assistant,ACTIVE
+C0337,Carlos,Ramírez,carlos.ramírez10@outlook.com,(323) 123-8071,Wayne Health,United States,Miami,12/29/2022,Director,Active
+C0090,DIEGO,Herrera,diego.herrera32@acme.com,+57 306 752 6090,Cyberdyne,US,Austin,2022-12-29,Coordinator,Inactive
+C0118,Camila,Ramírez,camila.ramírez34@hotmail.com,,Cyberdyne,ES,Barcelona,2024-01-24,Manager,Inactive 
+C0040,daniela,Rojas,daniela.rojas50@hotmail.com,,cyberdyne,Spain,Barcelona,09/09/2023,Manager,Inactive 
+C0012,Diego,García,diego.garcía43@yahoo.com,3221456084,Globex Corp,España,Madrid,10/15/2022,Analyst,Inactive 
+C0522,Tomás,Ramírez,TOMÁS.RAMÍREZ9@EMPRESA.CO,,Stark Logistics,Mexico ,,2022-09-27,Manager,active
+C0170,Sofía,Torres,sofía.torres67@empresa.co,,Vandelay Imports,US,Houston,2023-09-30,,Active
+C0454,isabella,Vargas,ISABELLA.VARGAS46@YAHOO.COM,,Soylent Co,Mexico,Monterrey,12/12/2023,Consultant,Pending
+C0217,Nicolás,Rodríguez,nicolás.rodríguez74@acme.com,,Vandelay Imports,Col.,Barranquilla,28/01/2022,Head of Operations,ACTIVE
+C0418,Laura,Moreno,laura.moreno12@gmail.com,,vandelay imports,Peru,,2022-11-11,,active
+C0354,Felipe,Rodríguez,,+57 329 744 6451,Initech SA,Mexico,Guadalajara,2024-09-13,Assistant,Active
+C0037,Santiago,Herrera,santiago.herrera90@gmail.com,(314) 232-2511,"Stark, Logistics",PE,Lima,24-Mar-2022,Director,Active
+C0341,Ana,Gómez,ana.gómez16@yahoo.com,(303) 344-8313,Vandelay Imports,U.S.A.,Austin,29-Dec-2022,,ACTIVE
+C0386,Lucía,Rodríguez,lucía.rodríguez24@acme.com,+57 315 849 2939,Initech SA,USA,Houston,03/23/2022,Head of Operations,active
+C0114,Lucía,Pérez,lucía.pérez47@hotmail.com,300.600.1013,hooli,Spain,Madrid,07/15/2024,Consultant,Inactive 
+C0027,Laura,Vargas,laura.vargas62@empresa.co,(303) 302-7361,Umbrella Foods,ES,,06/12/2023,Assistant,Inactive 
+C0006,Nicolás,Rodríguez,nicolás.rodríguez57@gmail.com,3248598748,Globex Corp,USA,Houston,13/07/2024,Head of Operations,ACTIVE
+C0045,Camila,Pérez,CAMILA.PÉREZ49@GMAIL.COM,(327) 802-3433,cyberdyne,Perú,Lima,16/09/2022,Analyst,Active
+C0319,Daniel,Martínez,daniel.martínez49@outlook.com,307.798.4364,"Soylent, Co",US,Houston,11/22/2022,Assistant,Pending
+C0287,sofía,Gómez,sofía.gómez56@empresa.co,312.470.5080,stark logistics,MX,CDMX,07/05/2024,Consultant,Inactive 
+C0276,Camila,Castro,CAMILA.CASTRO36@OUTLOOK.COM,(300) 215-5521,stark logistics,Mexico,Guadalajara,2023-02-09,Analyst,Pending
+C0351,MATEO,López,mateo.lópez3@yahoo.com,317.134.4730,Soylent Co,Colombia,Medellín,17/01/2024,Director,Pending
+C0338,Daniela,Mendoza,daniela.mendoza90@hotmail.com,,Cyberdyne,ES,Barcelona,2024-04-26,Analyst,Active
+C0271,Mateo,Vargas,mateo.vargas47@empresa.co,,Stark Logistics,U.S.A.,,12/04/2024,Director,Inactive 
+C0374,Valentina,Rodríguez,valentina.rodríguez70@yahoo.com,+57 311 536 6673,Hooli,Perú,Arequipa,2023-04-29,Manager,Active
+C0161,Isabella,Moreno,isabella.moreno82@hotmail.com,3117920333,Hooli,Spain,Barcelona,17-Jan-2024,Consultant,
+C0516,maría,Pérez,maría.pérez81@gmail.com,,Hooli,USA,Austin,2024-01-16,,Active
+C0310,María,Rodríguez,maría.rodríguez38@acme.com,(310) 475-3850,Stark Logistics,ES,Madrid,05/09/2022,,Inactive
+C0517,DANIEL,Sánchez,daniel.sánchez29@acme.com,+57 316 944 0258,Initech SA,MX,,02/07/2022,Director,Pending
+C0017,Nicolás,García,nicolás.garcía72@yahoo.com,,Stark Logistics,Spain,Barcelona,2022-05-22,Coordinator,
+C0528,ANA,Rojas,ana.rojas28@gmail.com,324.438.5128,Globex Corp,ES,,24-Nov-2023,Consultant,Inactive
+C0084,Juan,Pérez,juan.pérez31@hotmail.com,+57 306 668 3707,soylent co,Peru,Arequipa,2022-04-18,Consultant,ACTIVE
+C0033,Laura,Torres,laura.torres59@hotmail.com,320.411.4424,"Stark, Logistics",PE,Lima,08-Jan-2023,Coordinator,Inactive
+C0003,Ana,Castro,ana.castro75@empresa.co,,Stark Logistics,USA,Austin,01/08/2023,Head of Operations,Inactive 
+C0025,Daniela,Gómez,daniela.gómez41@gmail.com,(314) 343-8774,Soylent Co,Mexico ,CDMX,02-Oct-2022,Assistant,Inactive 
+C0518,Camila,Díaz,camila.díaz2@hotmail.com,316.788.7629,soylent co,España,,14-Mar-2023,Director,Active
+C0184,DIEGO,Sánchez,diego.sánchez46@outlook.com,+57 315 913 1001,umbrella foods,US,Miami,19/07/2023,,Inactive 
+C0561,Sofía,Castro,sofía.castro34@yahoo.com,,Cyberdyne,USA,,12-May-2024,Coordinator,ACTIVE
+C0421,Tomás,Martínez,tomás.martínez85@gmail.com,325.910.6318,Initech SA,U.S.A.,Austin,10/03/2024,Analyst,
+C0376,Mateo,Rodríguez,mateo.rodríguez51@empresa.co,(300) 403-7551,Wayne Health,PE,Arequipa,05/24/2022,Assistant,Inactive 
+C0130,María,Moreno,maría.moreno73@gmail.com,310.453.8023,Stark Logistics,Perú,Arequipa,06/23/2024,Manager,active
+C0301,mateo,Vargas,mateo.vargas63@acme.com,+57 311 583 0037,Globex Corp,España,Barcelona,23/11/2023,Manager,ACTIVE
+C0506,Camila,Martínez,CAMILA.MARTÍNEZ32@EMPRESA.CO,3207671994,acme ltd,US,Austin,11/14/2023,Assistant,Pending
+C0225,Paula,Mendoza,paula.mendoza66@acme.com,,vandelay imports,Mexico,Guadalajara,19/03/2022,Coordinator,Pending
+C0387,ISABELLA,Castro,isabella.castro98@gmail.com,313.707.3491,Wayne Health,ES,Madrid,01/05/2022,Director,active
+C0073,María,Rodríguez,maría.rodríguez81@gmail.com,+57 300 135 2940,acme ltd,Peru,Arequipa,02/04/2024,Manager,Inactive
+C0413,Valentina,Sánchez,valentina.sánchez27@acme.com,,Globex Corp,Perú,Lima,18/01/2022,,ACTIVE
+C0484,PAULA,Mendoza,paula.mendoza95@hotmail.com,(306) 922-9939,Vandelay Imports,España,Madrid,12-Aug-2022,Consultant,Inactive 
+C0163,MATEO,Castro,mateo.castro16@acme.com,,Cyberdyne,USA,Miami,03/05/2024,Coordinator,Active
+C0061,Mateo,Gómez,mateo.gómez22@acme.com,,Initech SA,United States,Houston,22-Oct-2022,Coordinator,
+C0457,Daniel,Herrera,daniel.herrera70@hotmail.com,(321) 963-3791,Initech SA,Mexico ,Guadalajara,06/17/2022,Head of Operations,ACTIVE
+C0404,Diego,Moreno,diego.moreno6@hotmail.com,3286179778,Cyberdyne,México,Guadalajara,03/28/2022,Head of Operations,ACTIVE
+C0288,Nicolás,Herrera,nicolás.herrera10@yahoo.com,(309) 837-9214,Wayne Health,Mexico ,Guadalajara,07/17/2023,Consultant,active
+C0302,DANIELA,Castro,daniela.castro92@gmail.com,319.695.7236,Initech SA,Spain,Madrid,11/17/2023,Assistant,Inactive 
+C0270,daniel,Pérez,daniel.pérez81yahoo.com,(323) 892-4725,Umbrella Foods,Peru,,08/07/2024,Director,Inactive 
+C0212,SOFÍA,Vargas,sofía.vargas58@acme.com,+57 326 652 9598,Umbrella Foods,Colombia,Medellín,2023-01-20,Coordinator,Pending
+C0004,Laura,Rodríguez,laura.rodríguez14@yahoo.com,3173389286,Vandelay Imports,Col.,Cali,09/09/2024,Assistant,Inactive 
+C0150,VALENTINA,Castro,valentina.castro12@yahoo.com,,stark logistics,Mexico ,Monterrey,07/30/2023,Coordinator,Inactive 
+C0176,Felipe,Pérez,felipe.pérez11@gmail.com,(324) 523-8164,cyberdyne,Colombia,Bogotá,2024-01-08,Head of Operations,Inactive 
+C0262,Juan,Ramírez,JUAN.RAMÍREZ47@EMPRESA.CO,,Stark Logistics,PE,Arequipa,2022-09-21,Consultant,Active
+C0323,LAURA,Martínez,laura.martínez47@outlook.com,,Umbrella Foods,Spain,Barcelona,05/15/2022,Coordinator,Inactive
+C0143,DANIELA,Rojas,daniela.rojas42@yahoo.com,+57 325 706 3323,Hooli,CO,Barranquilla,12/11/2023,Manager,Inactive 
+C0119,Paula,Rodríguez,paula.rodríguez12@empresa.co,3288435248,soylent co,US,Houston,2023-05-21,,Active
+C0223,Juan,Herrera,juan.herrera24@outlook.com,325.161.4188,Globex Corp,U.S.A.,Miami,02/05/2023,Head of Operations,
+C0568,mateo,Mendoza,mateo.mendoza25@yahoo.com,323.808.0988,"Stark, Logistics",México,,08/04/2022,Coordinator,Active
+C0209,DANIELA,Ramírez,daniela.ramírez77@empresa.co,,Umbrella Foods,ES,Madrid,09/04/2022,Analyst,
+C0544,María,Martínez,MARÍA.MARTÍNEZ87@ACME.COM,,"Umbrella, Foods",USA,Houston,25/01/2024,Consultant,Inactive
+C0395,Paula,Ramírez,PAULA.RAMÍREZ65@EMPRESA.CO,,cyberdyne,Mexico,CDMX,2024-04-20,Assistant,Inactive 
+C0157,Laura,Mendoza,laura.mendoza6@empresa.co,+57 304 797 5540,Cyberdyne,Mexico,CDMX,27-Nov-2023,Coordinator,active
+C0242,Isabella,Vargas,isabella.vargas46@acme.com,+57 320 410 6314,Cyberdyne,Perú,Arequipa,06/08/2024,Analyst,Pending
+C0038,Daniela,López,daniela.lópez59@acme.com,3203568646,Initech SA,Colombia,Barranquilla,2022-09-19,Director,Active
+C0493,María,Martínez,maría.martínez87@acme.com,,"Umbrella, Foods",USA,Houston,25/01/2024,Consultant,Inactive
+C0318,Sofía,Pérez,sofía.pérez27outlook.com,303.380.9340,"Soylent, Co",ES,Madrid,10-Oct-2023,Consultant,
+C0095,Isabella,Moreno,isabella.moreno60@hotmail.com,+57 308 416 3123,vandelay imports,México,Guadalajara,11/12/2023,Director,Pending
+C0330,María,Díaz,maría.díaz43@gmail.com,(319) 295-8596,Vandelay Imports,Mexico,Guadalajara,12-Sep-2023,Manager,ACTIVE
+C0437,MATEO,Pérez,mateo.pérez48@empresa.co,,Soylent Co,USA,Miami,07/09/2023,,ACTIVE
+C0142,Andrés,Díaz,andrés.díaz39@outlook.com,3045142470,initech sa,España,Barcelona,23-Aug-2024,Analyst,Pending
+C0015,Santiago,Torres,santiago.torres8@outlook.com,(310) 572-1627,Wayne Health,COLOMBIA,Cali,2022-01-21,Consultant,active
+C0424,VALENTINA,Rodríguez,valentina.rodríguez84@yahoo.com,328.594.6432,Globex Corp,PE,Arequipa,27/05/2023,Consultant,
+C0372,Daniela,López,daniela.lópez87@outlook.com,(322) 195-2103,Vandelay Imports,U.S.A.,Houston,04-Mar-2024,,Inactive 
+C0562,camila,Díaz,camila.díaz98@acme.com,(326) 844-3414,acme ltd,USA,Austin,06/23/2022,Director,Inactive 
+C0492,María,Martínez,maría.martínez20@empresa.co,+57 309 781 2017,Umbrella Foods,Mexico ,CDMX,02/03/2022,Director,ACTIVE
+C0549,felipe,Martínez,felipe.martínez18@outlook.com,,cyberdyne,United States,Austin,04/08/2022,Coordinator,Inactive
+C0167,Andrés,Rodríguez,,(321) 322-8682,Cyberdyne,U.S.A.,Austin,11/28/2023,Assistant,Inactive 
+C0479,Paula,Martínez,paula.martínez87@acme.com,,acme ltd,Perú,Arequipa,06-Jun-2024,Manager,Active
+C0289,CARLOS,Herrera,carlos.herrera8@yahoo.com,,Hooli,España,Barcelona,04/07/2024,Analyst,
+C0099,MARÍA,García,maría.garcía44@yahoo.com,(314) 617-7368,Wayne Health,Colombia,Cali,2022-09-11,Manager,
+C0298,Tomás,Martínez,TOMÁS.MARTÍNEZ79@ACME.COM,,Soylent Co,US,Houston,2022-02-08,Coordinator,Inactive 
+C0307,ISABELLA,Vargas,isabella.vargas13@empresa.co,3238081989,globex corp,ES,Barcelona,2024-04-15,Assistant,Inactive
+C0047,DANIEL,Torres,daniel.torres49@hotmail.com,(307) 303-8217,Stark Logistics,U.S.A.,Houston,31-Mar-2023,Assistant,ACTIVE
+C0068,Juan,Castro,juan.castro55@hotmail.com,+57 304 457 9918,Soylent Co,colombia,,26/06/2022,,
+C0092,Ana,Pérez,ana.pérez2@hotmail.com,3018119257,Initech SA,PE,Arequipa,13-Jun-2023,Manager,Active
+C0131,TOMÁS,García,tomás.garcía40@acme.com,,Wayne Health,México,Monterrey,20-Sep-2024,Director,ACTIVE
+C0284,Felipe,López,felipe.lópez22@empresa.co,+57 326 463 1040,Vandelay Imports,Mexico,Monterrey,01-Jun-2024,Head of Operations,Active
+C0076,CAMILA,Castro,camila.castro11@gmail.com,,vandelay imports,colombia,Cali,14/12/2022,Head of Operations,Inactive 
+C0438,CAMILA,López,camila.lópez39@outlook.com,3218807193,Acme Ltd,España,,07/01/2024,,Inactive 
+C0179,Valentina,Vargas,valentina.vargas25@yahoo.com,3224464833,Vandelay Imports,Peru,Lima,22/03/2024,Consultant,Active
+C0353,Daniel,Rodríguez,daniel.rodríguez76@empresa.co,+57 317 662 3387,umbrella foods,ES,Madrid,16-Jun-2024,Manager,Pending
+C0550,DANIEL,Díaz,daniel.díaz6@yahoo.com,(312) 635-9643,cyberdyne,Spain,,04/23/2024,Analyst,Active
+C0499,Daniela,Moreno,daniela.moreno11@yahoo.com,,Soylent Co,PE,Lima,18-Feb-2024,Director,Pending
+C0070,Nicolás,Martínez,nicolás.martínez11@hotmail.com,303.618.0363,Stark Logistics,USA,,2024-01-08,Assistant,Pending
+C0087,felipe,Herrera,felipe.herrera2@yahoo.com,(304) 750-0466,Initech SA,Spain,Barcelona,17/03/2023,Assistant,
+C0346,Santiago,Gómez,santiago.gómez58@empresa.co,,cyberdyne,España,Barcelona,30-Mar-2024,Director,Inactive
+C0426,Daniel,Rodríguez,daniel.rodríguez26@hotmail.com,,Initech SA,U.S.A.,Miami,2022-08-27,Head of Operations,ACTIVE
+C0369,Tomás,López,tomás.lópez76@gmail.com,,Vandelay Imports,PE,Arequipa,24-Mar-2023,Director,active
+C0459,DIEGO,Herrera,diego.herrera66@outlook.com,305.204.0509,cyberdyne,COLOMBIA,Bogotá,07/01/2023,,Inactive 
+C0553,santiago,Ramírez,santiago.ramírez46@yahoo.com,3203964148,Vandelay Imports,Perú,Arequipa,01/27/2023,Consultant,Inactive
+C0423,Nicolás,López,nicolás.lópez49@hotmail.com,,Acme Ltd,United States,Miami,27/10/2023,Assistant,active
+C0165,Mateo,Díaz,,309.748.3764,Soylent Co,PE,Lima,2023-01-04,Analyst,Pending
+C0537,camila,Castro,camila.castro11@gmail.com,,vandelay imports,colombia,Cali,14/12/2022,Head of Operations,Inactive 
+C0409,Juan,Pérez,juan.pérez65@hotmail.com,,Initech SA,CO,Cali,12-Dec-2023,Assistant,Active
+C0197,JUAN,Vargas,juan.vargas18@yahoo.com,3166186943,Initech SA,Peru,Arequipa,16/08/2024,Head of Operations,active
+C0315,Ana,Sánchez,ana.sánchez24@gmail.com,3098303099,Wayne Health,MX,Guadalajara,12/07/2022,Director,Inactive 
+C0305,ana,Mendoza,ana.mendoza45@hotmail.com,3281959950,Soylent Co,USA,Houston,08/19/2024,Manager,Inactive 
+C0069,TOMÁS,Díaz,tomás.díaz55@outlook.com,326.437.1048,Stark Logistics,ES,Barcelona,01/02/2024,Analyst,Pending
+C0291,Daniela,García,daniela.garcía54@yahoo.com,(321) 649-4543,Vandelay Imports,colombia,,05-May-2023,,Inactive 
+C0571,Daniela,Vargas,daniela.vargas49@gmail.com,,wayne health,Peru,Lima,2023-01-07,Director,Inactive 
+C0228,Daniela,Pérez,daniela.pérez93@acme.com,328.881.5920,Acme Ltd,US,Houston,24-Sep-2024,Coordinator,Inactive
+C0086,Isabella,Sánchez,isabella.sánchez18@acme.com,(326) 210-4124,initech sa,Mexico ,Monterrey,22/08/2024,Analyst,Pending
+C0540,Mateo,Sánchez,mateo.sánchez26@hotmail.com,,"Vandelay, Imports",España,Barcelona,11-Feb-2024,Assistant,Active
+C0333,MARÍA,Mendoza,maría.mendoza1@yahoo.com,,"Acme, Ltd",España,Barcelona,07/05/2022,Assistant,Inactive 
+C0254,Carlos,Díaz,carlos.díaz38@empresa.co,+57 325 191 0576,Soylent Co,Col.,Barranquilla,05/20/2022,Manager,active
+C0043,Mateo,Rodríguez,mateo.rodríguez94@yahoo.com,+57 328 499 2785,vandelay imports,Perú,Arequipa,2022-02-02,Director,Inactive
+C0187,Felipe,Rojas,felipe.rojas40@hotmail.com,317.540.2346,Soylent Co,ES,Madrid,12-Oct-2022,Head of Operations,Inactive
+C0257,Paula,Castro,paula.castro95@outlook.com,,Cyberdyne,Spain,Barcelona,07/06/2023,Director,Inactive 
+C0378,Juan,López,juan.lópez12@acme.com,308.843.4282,Umbrella Foods,México,Guadalajara,06/02/2023,Manager,active
+C0214,LUCÍA,Moreno,lucía.moreno37@hotmail.com,+57 302 859 3897,"Initech, SA",Mexico ,,12/06/2022,Head of Operations,Active
+C0121,Daniela,Rodríguez,daniela.rodríguez60@empresa.co,314.565.9701,Soylent Co,Spain,Barcelona,10/01/2022,Analyst,Active
+C0029,DANIEL,Rodríguez,daniel.rodríguez61@hotmail.com,315.682.8616,stark logistics,España,Barcelona,05/17/2023,Manager,Active
+C0052,Santiago,García,santiago.garcía28@gmail.com,+57 319 682 1856,acme ltd,United States,Houston,09-Mar-2022,Consultant,Pending
+C0504,diego,Vargas,diego.vargas58@acme.com,,Wayne Health,Peru,Arequipa,2023-06-03,Head of Operations,Inactive 
+C0233,Sofía,Castro,sofía.castro88@yahoo.com,,Soylent Co,España,Barcelona,16-Apr-2022,Consultant,Inactive 
+C0062,Sofía,Torres,sofía.torres20@acme.com,3041520742,Hooli,USA,Houston,05/28/2024,Director,ACTIVE
+C0385,Daniel,Rojas,daniel.rojas32@yahoo.com,325.428.3846,"Soylent, Co",U.S.A.,Miami,20/07/2024,Consultant,
+C0440,ana,López,ana.lópez22@gmail.com,(305) 230-8192,"Umbrella, Foods",Peru,Arequipa,07-Aug-2022,Coordinator,Inactive
+C0523,Camila,Castro,CAMILA.CASTRO36@OUTLOOK.COM,(300) 215-5521,stark logistics,Mexico,Guadalajara,2023-02-09,Analyst,Pending
+C0215,Ana,Mendoza,ana.mendoza61@yahoo.com,3086356680,umbrella foods,Mexico,CDMX,15/03/2022,,Active
+C0503,daniel,Gómez,daniel.gómez58@gmail.com,,wayne health,colombia,Medellín,17/11/2022,Head of Operations,Pending
+C0476,Carlos,Martínez,carlos.martínez92@gmail.com,3014188965,"Acme, Ltd",Mexico ,Guadalajara,28-Oct-2022,Analyst,Pending
+C0461,nicolás,Moreno,nicolás.moreno20@gmail.com,,Hooli,Spain,,10-Dec-2023,,Inactive
+C0474,Tomás,Rojas,tomás.rojas70@empresa.co,+57 316 823 7065,Umbrella Foods,Mexico,Guadalajara,07-Oct-2022,Manager,active
+C0193,Ana,Gómez,ana.gómez74@outlook.com,(328) 501-9913,Hooli,Spain,Barcelona,01/06/2022,Consultant,Inactive 
+C0152,DANIEL,Díaz,daniel.díaz6@yahoo.com,(312) 635-9643,cyberdyne,Spain,Madrid,04/23/2024,Analyst,Active
+C0308,Juan,López,juan.lópez91@acme.com,3013766133,Stark Logistics,PE,Lima,12/13/2022,Coordinator,Active
+C0256,Lucía,López,lucía.lópez50@acme.com,312.900.1929,cyberdyne,Col.,,2022-07-04,,Active
+C0390,Valentina,Castro,valentina.castro29@outlook.com,,Acme Ltd,Perú,Arequipa,2023-09-07,Director,Inactive
+C0162,María,Sánchez,maría.sánchez73@outlook.com,318.778.9455,Hooli,Perú,Lima,21-Apr-2023,Analyst,Pending
+C0533,valentina,Pérez,valentina.pérez69@yahoo.com,311.510.1935,Soylent Co,U.S.A.,Houston,2022-03-30,Manager,Pending
+C0109,María,Mendoza,maría.mendoza53@hotmail.com,,Initech SA,Perú,Lima,2022-07-29,Consultant,Inactive
+C0332,FELIPE,Torres,,3173783171,Soylent Co,Mexico ,Guadalajara,09/19/2022,Assistant,Inactive 
+C0475,Andrés,Martínez,andrés.martínez6@empresa.co,309.992.7613,Umbrella Foods,USA,Miami,03/01/2023,Analyst,Pending
+C0253,DIEGO,Pérez,diego.pérez34@outlook.com,(303) 889-9899,vandelay imports,Col.,Barranquilla,2023-03-14,Coordinator,
+C0022,Ana,López,,,initech sa,Mexico,CDMX,01-Dec-2022,Head of Operations,Active
+C0482,laura,Ramírez,laura.ramírez32@yahoo.com,3119180848,acme ltd,España,Madrid,2022-12-24,Head of Operations,Inactive 
+C0551,Laura,Vargas,laura.vargas29@hotmail.com,,Initech SA,Spain,Barcelona,02/03/2022,Assistant,Inactive 
+C0575,felipe,Torres,FELIPE.TORRES37@EMPRESA.CO,+57 305 122 1857,Hooli,Spain,Barcelona,12/22/2023,Director,
+C0304,Diego,Sánchez,diego.sánchez95@hotmail.com,+57 316 488 2585,globex corp,Mexico,,18-Mar-2024,Manager,Inactive 
+C0433,Andrés,Moreno,andrés.moreno27@acme.com,313.438.5676,Initech SA,Peru,Arequipa,27-Aug-2023,Coordinator,ACTIVE
+C0498,Lucía,Vargas,lucía.vargas51@yahoo.com,(321) 560-2994,Vandelay Imports,CO,Cali,07/01/2024,Manager,Pending
+C0560,Juan,Castro,juan.castro55@hotmail.com,+57 304 457 9918,Soylent Co,colombia,,26/06/2022,,
+C0573,SANTIAGO,Pérez,santiago.pérez98@hotmail.com,,"Umbrella, Foods",México,,06/05/2023,Manager,Inactive 
+C0439,DIEGO,Herrera,diego.herrera83@gmail.com,310.408.2277,Initech SA,Colombia,Barranquilla,02/21/2024,,Active
+C0008,Felipe,Gómez,FELIPE.GÓMEZ38@ACME.COM,,Initech SA,Spain,Barcelona,21-Jul-2022,,Active
+C0455,ANA,Herrera,ana.herrera11@acme.com,,Umbrella Foods,Colombia,Medellín,30-Aug-2023,Director,Inactive 
+C0088,Tomás,Mendoza,tomás.mendoza52@empresa.co,3172479773,Wayne Health,U.S.A.,Austin,2022-10-19,,ACTIVE
+C0569,andrés,Rodríguez,,(321) 322-8682,Cyberdyne,U.S.A.,Austin,11/28/2023,Assistant,Inactive 
+C0059,Valentina,Rojas,,+57 300 230 7051,Globex Corp,Spain,Barcelona,2023-07-04,Director,ACTIVE
+C0102,Lucía,Castro,lucía.castro96@empresa.co,(305) 404-1100,Soylent Co,USA,,03/08/2023,Analyst,ACTIVE
+C0183,SANTIAGO,Torres,santiago.torres64@yahoo.com,301.743.9500,wayne health,Spain,Madrid,2024-02-22,,Active
+C0316,Daniela,Vargas,daniela.vargas49@gmail.com,,wayne health,Peru,Lima,2023-01-07,Director,Inactive 
+C0138,Nicolás,Mendoza,nicolás.mendoza5@hotmail.com,+57 313 438 0820,"Globex, Corp",United States,Austin,21/02/2024,Assistant,
+C0196,SANTIAGO,Moreno,santiago.moreno27@empresa.co,,Initech SA,México,CDMX,08/18/2022,Manager,ACTIVE
+C0005,Nicolás,Mendoza,nicolás.mendoza38@hotmail.com,,Wayne Health,U.S.A.,Houston,24-Sep-2022,Head of Operations,Inactive
+C0487,Daniela,Rojas,daniela.rojas92@yahoo.com,(301) 194-2089,umbrella foods,CO,Barranquilla,2023-11-05,Coordinator,
+C0570,maría,García,MARÍA.GARCÍA18HOTMAIL.COM,(323) 200-3736,globex corp,U.S.A.,Houston,30/08/2022,Head of Operations,
+C0181,Paula,Rodríguez,paula.rodríguez32@outlook.com,(323) 145-9050,stark logistics,Col.,Medellín,07-Aug-2022,Manager,Active
+C0171,Juan,Torres,JUAN.TORRES96@EMPRESA.CO,+57 322 558 6660,"Stark, Logistics",Spain,Barcelona,19-Jun-2023,Director,active
+C0259,Tomás,López,tomás.lópez19@yahoo.com,,"Umbrella, Foods",PE,Arequipa,22/04/2023,Head of Operations,ACTIVE
+C0051,LUCÍA,Ramírez,lucía.ramírez80@empresa.co,+57 313 734 0297,Vandelay Imports,COLOMBIA,Bogotá,30/04/2023,Manager,Inactive
+C0556,María,Rodríguez,MARÍA.RODRÍGUEZ4@GMAIL.COM,+57 314 855 2102,Cyberdyne,US,Austin,07-Jun-2022,Analyst,Inactive
+C0089,DANIELA,Moreno,daniela.moreno29@yahoo.com,327.379.6576,Cyberdyne,US,Austin,2022-09-18,Assistant,Inactive
+C0219,Andrés,Martínez,andrés.martínez28@gmail.com,327.355.5103,"Vandelay, Imports",Mexico,Guadalajara,12/24/2023,Consultant,active
+C0373,Juan,Herrera,juan.herrera36@outlook.com,,Umbrella Foods,United States,Austin,2024-01-18,Head of Operations,Inactive
+C0419,Daniela,Rodríguez,daniela.rodríguez36@hotmail.com,+57 321 975 6663,stark logistics,U.S.A.,Miami,05/06/2022,Coordinator,ACTIVE
+C0075,MARÍA,García,maría.garcía5hotmail.com,,Umbrella Foods,Col.,Cali,2024-09-14,Coordinator,Inactive
+C0377,Paula,Moreno,paula.moreno68@hotmail.com,(303) 236-4967,hooli,COLOMBIA,Bogotá,18/07/2024,Director,
+C0189,Mateo,Moreno,mateo.moreno26@hotmail.com,3244725479,Globex Corp,CO,Medellín,23-May-2023,Analyst,
+C0336,DANIEL,Sánchez,daniel.sánchez29@acme.com,+57 316 944 0258,Initech SA,MX,CDMX,02/07/2022,Director,Pending
+C0230,Valentina,Martínez,VALENTINA.MARTÍNEZ61@HOTMAIL.COM,3025090846,vandelay imports,MX,,04/16/2022,,Inactive
+C0236,PAULA,López,  paula.lópez20@outlook.com ,(306) 693-1903,cyberdyne,Spain,Barcelona,12/03/2022,,Inactive 
+C0269,LAURA,Vargas,laura.vargas5@empresa.co,3138209173,Soylent Co,Spain,Madrid,02/20/2024,Coordinator,Inactive
+C0166,valentina,Vargas,valentina.vargas39@outlook.com,322.242.5021,"Wayne, Health",Spain,,06/29/2023,Manager,
+C0396,SANTIAGO,Herrera,santiago.herrera44@yahoo.com,(325) 811-3473,"Initech, SA",Mexico ,CDMX,09/11/2022,Director,Inactive
+C0520,Carlos,López,CARLOS.LÓPEZ29@HOTMAIL.COM,313.276.2290,Soylent Co,Colombia,Medellín,10/01/2022,Analyst,Inactive
+C0154,Daniela,Rojas,daniela.rojas5@gmail.com,3108899008,Acme Ltd,Mexico,Monterrey,15/12/2022,,Pending
+C0178,camila,Moreno,camila.moreno29@outlook.com,3126432277,globex corp,Colombia,Medellín,10/07/2022,Analyst,active
+C0153,Santiago,Torres,santiago.torres58@acme.com,,wayne health,Spain,Madrid,01/24/2024,Analyst,Inactive 
+C0104,Valentina,Ramírez,valentina.ramírez58@empresa.co,,stark logistics,colombia,Medellín,03/18/2023,Coordinator,
+C0077,Sofía,Martínez,SOFÍA.MARTÍNEZ63@HOTMAIL.COM,+57 307 269 0395,Initech SA,España,Madrid,2024-05-30,Coordinator,ACTIVE
+C0097,camila,García,camila.garcía48@outlook.com,,"Soylent, Co",U.S.A.,Austin,01/28/2024,Director,Active
+C0024,Camila,Moreno,camila.moreno85@yahoo.com,315.396.5259,Wayne Health,México,Guadalajara,02-Apr-2024,,active
+C0094,Sofía,Díaz,sofía.díaz85@acme.com,,"Umbrella, Foods",Perú,,16-Mar-2022,Manager,Pending
+C0105,Carlos,Moreno,carlos.moreno14@hotmail.com,309.706.0336,Wayne Health,colombia,Cali,06/29/2023,Coordinator,Inactive
+C0220,andrés,Mendoza,  andrés.mendoza24@yahoo.com ,3142646216,"Stark, Logistics",Spain,Madrid,29/12/2022,,Inactive 
+C0469,DANIELA,Gómez,daniela.gómez30@gmail.com,300.598.0868,Soylent Co,Mexico,,01/02/2022,,active
+C0147,Carlos,Martínez,  carlos.martínez41@empresa.co ,(303) 594-1094,Umbrella Foods,MX,,2024-02-08,Head of Operations,Inactive
+C0277,ANDRÉS,Vargas,andrés.vargas21@yahoo.com,305.239.9007,Cyberdyne,Peru,Arequipa,23-Mar-2023,Consultant,Pending
+C0139,paula,Rojas,PAULA.ROJAS21@GMAIL.COM,320.736.2690,Wayne Health,colombia,Barranquilla,27/07/2024,Analyst,Pending
+C0416,María,García,maría.garcía12@yahoo.com,(324) 992-5708,"Soylent, Co",Spain,Madrid,10-Feb-2022,Assistant,Active
+C0082,ISABELLA,Gómez,ISABELLA.GÓMEZ81@EMPRESA.CO,303.986.8581,initech sa,COLOMBIA,Barranquilla,11-Jul-2023,,
+C0456,Sofía,Díaz,sofía.díaz20yahoo.com,,Vandelay Imports,ES,Madrid,28/02/2023,Head of Operations,Pending
+C0085,LUCÍA,Martínez,lucía.martínez19@gmail.com,3022824645,"Globex, Corp",CO,Barranquilla,2024-07-07,Manager,Inactive 
+C0136,Diego,Vargas,diego.vargas58@acme.com,,Wayne Health,Peru,Arequipa,2023-06-03,Head of Operations,Inactive 
+C0065,Paula,Rojas,paula.rojas14@yahoo.com,(304) 795-2082,"Globex, Corp",ES,Madrid,22/03/2023,Coordinator,active
+C0151,SOFÍA,Rojas,sofía.rojas99@empresa.co,302.546.2306,Vandelay Imports,ES,Barcelona,01/04/2023,Coordinator,Inactive
+C0511,FELIPE,Moreno,FELIPE.MORENO19@EMPRESA.CO,312.905.9083,Acme Ltd,España,Barcelona,23-Oct-2022,Head of Operations,Inactive
+C0430,Sofía,Vargas,sofía.vargas70@yahoo.com,(322) 381-1358,"Initech, SA",colombia,Barranquilla,02/28/2023,Coordinator,Active
+C0552,nicolás,Díaz,  nicolás.díaz46@hotmail.com ,3275191232,Soylent Co,COLOMBIA,Bogotá,03/09/2023,Head of Operations,Inactive
+C0329,DANIELA,Díaz,  daniela.díaz22@acme.com ,,Wayne Health,ES,,06-Feb-2024,Analyst,active
+C0243,Santiago,Rojas,santiago.rojas40@empresa.co,,wayne health,United States,Austin,2023-01-03,Head of Operations,active
+C0293,MARÍA,Sánchez,maría.sánchez73@acme.com,323.944.6385,Globex Corp,COLOMBIA,Cali,14-Oct-2022,Manager,Inactive
+C0391,Tomás,Sánchez,tomás.sánchez34@yahoo.com,3107389339,Globex Corp,Perú,Lima,2023-11-21,Coordinator,Inactive 
+C0399,Juan,Moreno,juan.moreno70@hotmail.com,312.199.0241,Umbrella Foods,Perú,Arequipa,09/25/2023,Director,active
+C0268,Juan,Pérez,juan.pérez66@hotmail.com,,Umbrella Foods,United States,,17/08/2023,Analyst,
+C0246,daniela,Ramírez,daniela.ramírez90@acme.com,(305) 322-7915,"Wayne, Health",Spain,Barcelona,10/12/2023,,
+C0436,MARÍA,Pérez,maría.pérez91@acme.com,+57 316 139 7211,Umbrella Foods,España,Madrid,2022-01-07,Analyst,Pending
+C0393,Carlos,López,carlos.lópez29@hotmail.com,313.276.2290,Soylent Co,Colombia,Medellín,10/01/2022,Analyst,Inactive
+C0107,Nicolás,Martínez,nicolás.martínez64@acme.com,+57 329 775 4595,Wayne Health,USA,Austin,12/14/2022,,Inactive
+C0063,NICOLÁS,Ramírez,nicolás.ramírez69@outlook.com,(321) 477-7534,"Soylent, Co",Mexico ,CDMX,05/03/2022,,ACTIVE
+C0519,lucía,Ramírez,lucía.ramírez20@empresa.co,3258688053,Globex Corp,CO,Cali,23/01/2023,Consultant,Active
+C0363,FELIPE,Martínez,felipe.martínez41@yahoo.com,+57 320 677 2990,Hooli,USA,Miami,02/16/2022,Coordinator,Active
+C0127,Juan,Mendoza,,3242878865,Acme Ltd,colombia,Cali,2023-12-26,Assistant,ACTIVE
+C0192,Felipe,Mendoza,felipe.mendoza82@hotmail.com,3247596512,Initech SA,MX,CDMX,2024-02-27,Consultant,
+C0415,Mateo,Herrera,mateo.herrera16@gmail.com,3002151479,Hooli,Mexico,Guadalajara,2022-07-17,Manager,ACTIVE
+C0251,María,Pérez,maría.pérez8@gmail.com,,Wayne Health,Peru,Lima,2023-01-28,Consultant,Inactive
+C0348,Isabella,López,isabella.lópez69outlook.com,3063299022,Hooli,US,Houston,07/12/2023,Coordinator,Active
+C0477,Daniela,López,daniela.lópez66@gmail.com,305.616.2636,stark logistics,México,Guadalajara,30/05/2023,Director,Inactive
+C0328,Diego,López,diego.lópez68@outlook.com,3232804767,Stark Logistics,MX,Monterrey,05-Dec-2022,Director,Inactive
+C0490,Laura,Moreno,LAURA.MORENO70@OUTLOOK.COM,,Soylent Co,Mexico,Guadalajara,2024-06-01,Assistant,Active
+C0112,paula,Sánchez,  paula.sánchez48@outlook.com ,3279031150,"Stark, Logistics",United States,Miami,10/02/2022,,ACTIVE
+C0026,Lucía,García,LUCÍA.GARCÍA44@EMPRESA.CO,(318) 966-8625,Hooli,ES,,01/11/2022,Assistant,Inactive 
+C0141,ANDRÉS,Rodríguez,andrés.rodríguez99@outlook.com,328.509.7273,Umbrella Foods,Colombia,Bogotá,2022-05-23,Consultant,Active
+C0247,Santiago,Castro,santiago.castro92@yahoo.com,(300) 682-9317,Umbrella Foods,U.S.A.,Austin,2022-05-14,Consultant,Inactive
+C0048,Felipe,Díaz,felipe.díaz79@gmail.com,303.594.0327,wayne health,México,Monterrey,04/14/2022,Analyst,Inactive
+C0311,María,Pérez,maría.pérez79@gmail.com,+57 316 621 7520,Initech SA,España,Madrid,17-Sep-2023,Head of Operations,Inactive 
+C0201,nicolás,Moreno,nicolás.moreno38@empresa.co,+57 315 460 2710,"Umbrella, Foods",Spain,Madrid,19/05/2023,Director,active
+C0128,Paula,Ramírez,paula.ramírez24@gmail.com,(312) 727-3429,Stark Logistics,USA,Houston,2022-05-12,,
+C0497,Paula,Castro,paula.castro51@acme.com,328.714.3955,Cyberdyne,US,Austin,12-Feb-2024,Manager,Pending
+C0039,Camila,Gómez,camila.gómez92@outlook.com,(323) 771-1533,Umbrella Foods,USA,,26-Mar-2023,Analyst,
+C0412,Daniel,Moreno,daniel.moreno71@hotmail.com,,Umbrella Foods,U.S.A.,Miami,2023-09-05,Analyst,Inactive 
+C0261,ANDRÉS,Díaz,andrés.díaz64@empresa.co,320.127.3133,initech sa,United States,Austin,05/03/2024,Consultant,
+C0536,paula,Martínez,paula.martínez43@outlook.com,,Acme Ltd,PE,Lima,06/24/2022,Manager,Inactive
+C0028,maría,Sánchez,maría.sánchez20@gmail.com,3074462329,Soylent Co,Spain,Barcelona,07/27/2023,Manager,Active
+C0145,Tomás,Vargas,tomás.vargas36@hotmail.com,,cyberdyne,Spain,Barcelona,10-Oct-2023,Coordinator,Inactive 
+C0035,SOFÍA,Castro,sofía.castro93@empresa.co,313.617.9249,Umbrella Foods,PE,Lima,29/04/2022,Coordinator,ACTIVE
+C0115,TOMÁS,Rodríguez,tomás.rodríguez92@gmail.com,(326) 693-8184,wayne health,USA,,2024-04-17,Analyst,Active
+C0290,ISABELLA,Herrera,isabella.herrera30@yahoo.com,321.191.7719,hooli,España,Barcelona,09/09/2024,Analyst,Inactive 
+C0046,Mateo,Pérez,mateo.pérez44@gmail.com,307.262.8825,vandelay imports,MX,Monterrey,11/05/2022,Director,Inactive 
+C0245,DANIELA,López,daniela.lópez35@yahoo.com,304.164.5545,acme ltd,ES,,09/17/2024,Coordinator,Inactive
+C0529,Ana,Mendoza,ANA.MENDOZA61@YAHOO.COM,3086356680,umbrella foods,Mexico,CDMX,15/03/2022,,Active
+C0317,CAMILA,Castro,camila.castro64@empresa.co,317.678.8847,vandelay imports,Spain,Madrid,05/11/2022,Assistant,Active
+C0286,Santiago,Gómez,santiago.gómez14@empresa.co,(328) 121-0969,Wayne Health,México,CDMX,09/18/2024,Manager,Inactive 
+C0155,Lucía,Ramírez,lucía.ramírez20@empresa.co,3258688053,Globex Corp,CO,Cali,23/01/2023,Consultant,Active
+C0263,Mateo,Torres,,300.137.7233,Initech SA,México,CDMX,09/04/2022,Assistant,
+C0103,LUCÍA,Martínez,lucía.martínez3@outlook.com,324.364.5086,Stark Logistics,PE,Lima,2022-09-10,Coordinator,Inactive
+C0401,Nicolás,Castro,,,globex corp,Perú,Lima,07/25/2022,Head of Operations,Inactive
+C0156,Daniel,Vargas,daniel.vargas29@gmail.com,,Umbrella Foods,United States,Miami,03/11/2023,Consultant,
+C0110,Camila,Rodríguez,camila.rodríguez44@acme.com,,Initech SA,U.S.A.,Austin,2022-08-07,Analyst,active
+C0111,Felipe,Torres,felipe.torres36@yahoo.com,301.644.1179,Hooli,Peru,Arequipa,03/31/2024,Assistant,Inactive
+C0384,diego,Torres,diego.torres80@gmail.com,(314) 776-6745,soylent co,España,Madrid,07/12/2024,Analyst,Active
+C0514,Felipe,Ramírez,FELIPE.RAMÍREZ26@EMPRESA.CO,,Soylent Co,ES,Madrid,2024-07-11,Coordinator,Inactive 
+C0032,Felipe,Gómez,felipe.gómez47@outlook.com,,cyberdyne,MX,CDMX,14/11/2023,Director,ACTIVE
+C0392,DANIELA,Ramírez,daniela.ramírez8empresa.co,(325) 511-4305,Stark Logistics,PE,Lima,2023-04-09,Head of Operations,Pending
+C0275,Santiago,Herrera,santiago.herrera65@empresa.co,3196451341,cyberdyne,CO,Bogotá,31-Mar-2022,Director,ACTIVE
+C0002,Paula,García,paula.garcía41@yahoo.com,,Soylent Co,COLOMBIA,Barranquilla,10/22/2022,Head of Operations,active
+C0054,Ana,Herrera,ANA.HERRERA64@EMPRESA.CO,315.265.3277,Stark Logistics,Mexico,CDMX,06/21/2023,Analyst,Inactive
+C0164,laura,Torres,  laura.torres99@outlook.com ,,globex corp,Perú,Arequipa,13-Jan-2022,Assistant,Active
+C0431,LAURA,Ramírez,laura.ramírez43@gmail.com,312.432.2555,Soylent Co,España,Madrid,2022-06-10,Coordinator,active
+C0186,Diego,Gómez,diego.gómez95@gmail.com,318.499.1836,Hooli,MX,Monterrey,2023-04-10,,Pending
+C0480,SOFÍA,Pérez,sofía.pérez87@hotmail.com,,wayne health,Colombia,Cali,29-Sep-2023,Head of Operations,Pending
+C0349,Diego,Moreno,diego.moreno37@acme.com,(326) 433-9429,globex corp,Mexico,Guadalajara,06/09/2022,Assistant,Active
+C0173,Carlos,Ramírez,carlos.ramírez93@hotmail.com,+57 317 628 8349,Acme Ltd,Peru,Arequipa,27/09/2023,Manager,Inactive 
+C0149,Ana,García,ana.garcía89@outlook.com,3211219122,initech sa,US,Houston,2024-01-23,Consultant,
+C0359,Nicolás,Martínez,nicolás.martínez43@hotmail.com,(304) 230-9363,Initech SA,España,Barcelona,05/02/2022,Assistant,
+C0383,Valentina,Sánchez,valentina.sánchez37@empresa.co,,Globex Corp,España,Barcelona,07/18/2023,Director,active
+C0140,Camila,García,camila.garcía12@gmail.com,317.799.6143,cyberdyne,España,Barcelona,13-Nov-2023,Coordinator,Active
+C0260,Andrés,Ramírez,andrés.ramírez1@hotmail.com,+57 312 938 8406,Hooli,US,Austin,11-Jan-2024,,active
+C0405,DIEGO,Rodríguez,diego.rodríguez64@empresa.co,300.331.2425,Acme Ltd,PE,Arequipa,2024-07-24,Head of Operations,Pending
+C0044,PAULA,Pérez,paula.pérez65@hotmail.com,+57 314 383 3938,Initech SA,España,,04/08/2023,Analyst,
+C0281,Paula,Díaz,paula.díaz39@gmail.com,(328) 678-3713,Stark Logistics,COLOMBIA,Cali,09/24/2023,Director,active
+C0205,FELIPE,Torres,FELIPE.TORRES37@EMPRESA.CO,+57 305 122 1857,Hooli,Spain,Barcelona,12/22/2023,Director,
+C0462,Paula,Díaz,paula.díaz24@gmail.com,,Umbrella Foods,Perú,Lima,01/13/2023,Analyst,Active
+C0041,Sofía,Martínez,sofía.martínez14@gmail.com,+57 316 109 6826,"Soylent, Co",Spain,Madrid,2023-01-19,Coordinator,ACTIVE
+C0297,sofía,Herrera,sofía.herrera53@empresa.co,,Umbrella Foods,United States,Houston,2023-11-17,Director,Inactive
+C0345,andrés,Vargas,andrés.vargas35@hotmail.com,327.970.9536,Vandelay Imports,ES,Barcelona,10/27/2022,Head of Operations,ACTIVE
+C0342,carlos,Martínez,carlos.martínez31@yahoo.com,(312) 218-3284,Globex Corp,Spain,Madrid,23-Aug-2024,Head of Operations,active
+C0460,Juan,Rojas,juan.rojas65@gmail.com,(324) 738-4203,Umbrella Foods,United States,Austin,04/04/2023,Analyst,ACTIVE
+C0014,daniel,Torres,,301.687.7173,Hooli,PE,Lima,2022-08-09,Head of Operations,Inactive
+C0021,CARLOS,Sánchez,carlos.sánchez37@acme.com,313.115.8525,Initech SA,United States,Austin,31/01/2022,Manager,ACTIVE
+C0306,Daniela,Mendoza,daniela.mendoza37@gmail.com,3031872178,hooli,Mexico ,Guadalajara,21/12/2022,Manager,ACTIVE
+C0335,ana,Pérez,ana.pérez15@yahoo.com,323.755.2864,umbrella foods,Perú,Lima,21-Apr-2022,Manager,active
+C0406,andrés,Mendoza,andrés.mendoza28@empresa.co,,Vandelay Imports,Spain,Madrid,03/19/2022,Coordinator,Inactive 
+C0194,Valentina,Ramírez,valentina.ramírez90@acme.com,,Wayne Health,ES,Madrid,2024-04-23,Coordinator,Pending
+C0567,Andrés,Castro,andrés.castro80@acme.com,(300) 248-1194,Stark Logistics,PE,,2022-11-25,Coordinator,Pending
+C0532,Sofía,Castro,sofía.castro88@yahoo.com,,Soylent Co,España,,16-Apr-2022,Consultant,Inactive 
+C0159,Andrés,Gómez,andrés.gómez14hotmail.com,+57 311 216 8267,initech sa,MX,Guadalajara,02/26/2023,Manager,Active
+C0237,Nicolás,Sánchez,nicolás.sánchez71@empresa.co,304.906.6916,globex corp,Colombia,Barranquilla,2023-07-15,Analyst,
+C0113,Mateo,Sánchez,mateo.sánchez26@hotmail.com,+57 308 446 8772,"Vandelay, Imports",España,Barcelona,11-Feb-2024,Assistant,Active
+C0158,nicolás,Vargas,nicolás.vargas34@gmail.com,,Initech SA,España,Madrid,07/12/2022,Analyst,Inactive 
+C0278,JUAN,Ramírez,juan.ramírez14@outlook.com,+57 308 445 3066,Initech SA,España,Barcelona,17-Apr-2023,Assistant,Inactive
+C0010,tomás,Ramírez,tomás.ramírez5@empresa.co,3001808451,Initech SA,United States,Miami,12-Aug-2022,Manager,active
+C0091,FELIPE,Pérez,felipe.pérez74@hotmail.com,300.993.7822,globex corp,PE,Arequipa,2022-01-27,Head of Operations,Inactive
+C0574,santiago,Mendoza,santiago.mendoza85@acme.com,3089190800,Soylent Co,Perú,Arequipa,2023-07-16,Manager,Active
+C0267,valentina,Rojas,valentina.rojas41empresa.co,,Vandelay Imports,España,Madrid,16/03/2022,Assistant,Inactive 
+C0403,Daniel,Pérez,DANIEL.PÉREZ78@ACME.COM,317.835.5060,Vandelay Imports,Mexico ,,09/08/2023,Assistant,Inactive
+C0202,Daniel,Gómez,daniel.gómez18@hotmail.com,(310) 417-9315,Umbrella Foods,U.S.A.,Miami,12-Jan-2023,Consultant,
+C0473,Valentina,Rojas,valentina.rojas1hotmail.com,3128003640,Soylent Co,COLOMBIA,Bogotá,11-Sep-2023,Manager,Active
+C0402,Laura,Gómez,laura.gómez39@gmail.com,,Acme Ltd,USA,Austin,12/25/2023,Analyst,Inactive
+C0485,Camila,Díaz,camila.díaz98@acme.com,(326) 844-3414,acme ltd,USA,Austin,06/23/2022,Director,Inactive 
+C0239,Valentina,Díaz,VALENTINA.DÍAZ89@EMPRESA.CO,3247726242,Globex Corp,PE,Lima,14-Nov-2023,Assistant,active
+C0512,CARLOS,Sánchez,carlos.sánchez37@acme.com,,Initech SA,United States,Austin,31/01/2022,Manager,ACTIVE
+C0126,Mateo,Mendoza,mateo.mendoza25@yahoo.com,323.808.0988,"Stark, Logistics",México,,08/04/2022,Coordinator,Active
+C0137,maría,García,maría.garcía18hotmail.com,(323) 200-3736,globex corp,U.S.A.,Houston,30/08/2022,Head of Operations,
+C0018,Isabella,Torres,isabella.torres41yahoo.com,3038894436,Wayne Health,Peru,Arequipa,08/27/2022,Assistant,ACTIVE
+C0144,Carlos,López,CARLOS.LÓPEZ24@EMPRESA.CO,+57 311 222 8707,"Soylent, Co",CO,Cali,2022-12-25,Consultant,Inactive 
+C0481,Laura,Díaz,laura.díaz82@outlook.com,312.284.9263,Soylent Co,colombia,Bogotá,03/24/2023,Assistant,Active
+C0244,Valentina,Mendoza,VALENTINA.MENDOZA31@OUTLOOK.COM,3089568284,Umbrella Foods,CO,,26-Apr-2022,,Active
+C0563,Valentina,Vargas,valentina.vargas25@yahoo.com,3224464833,Vandelay Imports,Peru,,22/03/2024,Consultant,Active
+C0322,Camila,Rojas,camila.rojas41@empresa.co,,Acme Ltd,colombia,Bogotá,04-May-2022,,Pending
+C0446,Isabella,Vargas,isabella.vargas51hotmail.com,+57 327 278 7249,Vandelay Imports,España,Madrid,08/02/2022,Assistant,Inactive
+C0146,Ana,Martínez,ana.martínez76@outlook.com,(322) 156-9809,cyberdyne,colombia,Medellín,06/21/2023,Director,ACTIVE
+C0280,Lucía,Rodríguez,lucía.rodríguez38@empresa.co,,Acme Ltd,Col.,Cali,01/03/2023,Manager,Pending
+C0370,DANIEL,Gómez,DANIEL.GÓMEZ42@YAHOO.COM,323.227.7849,stark logistics,Spain,Madrid,25/09/2024,Head of Operations,ACTIVE
+C0463,daniel,Torres,daniel.torres36@gmail.com,3131619103,Soylent Co,México,,24/01/2022,Head of Operations,
+C0120,Nicolás,Sánchez,NICOLÁS.SÁNCHEZ52@EMPRESA.CO,313.409.7960,Acme Ltd,ES,Barcelona,2023-04-28,Analyst,Active
+C0527,DANIELA,Moreno,daniela.moreno29@yahoo.com,,Cyberdyne,US,Austin,2022-09-18,Assistant,Inactive
+C0355,DANIELA,Ramírez,daniela.ramírez98@outlook.com,+57 308 698 5239,Hooli,USA,Austin,11-Apr-2022,Coordinator,ACTIVE
+C0255,Mateo,Sánchez,mateo.sánchez93@gmail.com,323.827.0546,Hooli,Peru,Lima,09/30/2023,Coordinator,ACTIVE
+C0036,JUAN,Pérez,juan.pérez4@empresa.co,304.581.7017,Stark Logistics,colombia,Cali,15/05/2023,Manager,Active
+C0034,LAURA,Vargas,laura.vargas1empresa.co,+57 319 531 5564,Hooli,México,CDMX,24-Jul-2022,Manager,active
+C0483,María,Castro,MARÍA.CASTRO4@OUTLOOK.COM,3095186998,Acme Ltd,México,Guadalajara,2022-08-06,Manager,Inactive 
+C0417,Valentina,Pérez,valentina.pérez69@yahoo.com,311.510.1935,Soylent Co,U.S.A.,Houston,2022-03-30,Manager,Pending
+C0210,Santiago,Ramírez,santiago.ramírez46@yahoo.com,3203964148,Vandelay Imports,Perú,Arequipa,01/27/2023,Consultant,Inactive
+C0428,NICOLÁS,Torres,nicolás.torres44@acme.com,+57 306 655 2064,hooli,Spain,Barcelona,21-Dec-2022,,
+C0273,Juan,Sánchez,juan.sánchez4@gmail.com,+57 311 345 7798,Stark Logistics,U.S.A.,Houston,01/07/2024,Manager,Active
+C0072,Ana,Díaz,ana.díaz62@outlook.com,(321) 316-1862,Hooli,USA,,2023-09-25,Consultant,Inactive
+C0020,laura,López,laura.lópez90@hotmail.com,,globex corp,MX,CDMX,02/03/2023,Consultant,Inactive 
+C0564,laura,Moreno,laura.moreno16@gmail.com,3142342778,umbrella foods,U.S.A.,Austin,01/04/2024,Assistant,ACTIVE
+C0434,Santiago,Herrera,santiago.herrera27@yahoo.com,,Stark Logistics,Peru,Lima,11/08/2022,Manager,active
+C0320,DIEGO,Rojas,diego.rojas88@acme.com,3207807714,Globex Corp,Peru,,14-Oct-2023,Assistant,Active
+C0213,María,Pérez,maría.pérez81@gmail.com,,Hooli,USA,Austin,2024-01-16,,Active
+C0200,Juan,Vargas,juan.vargas67@empresa.co,,Soylent Co,USA,,23-Dec-2022,Manager,ACTIVE
+C0375,FELIPE,Moreno,felipe.moreno19@empresa.co,312.905.9083,Acme Ltd,España,Barcelona,23-Oct-2022,Head of Operations,Inactive
+C0452,Daniela,Martínez,daniela.martínez46@acme.com,,acme ltd,MX,Monterrey,09/07/2022,Assistant,
+C0398,Tomás,Torres,tomás.torres21@empresa.co,314.384.8766,Soylent Co,Perú,,03/06/2024,Consultant,
+C0566,maría,Moreno,maría.moreno73@gmail.com,310.453.8023,Stark Logistics,Perú,Arequipa,06/23/2024,Manager,active
+C0422,Camila,Martínez,CAMILA.MARTÍNEZ32@EMPRESA.CO,3207671994,acme ltd,US,Austin,11/14/2023,Assistant,Pending
+C0309,TOMÁS,Moreno,tomás.moreno52@yahoo.com,3056814807,Vandelay Imports,Col.,Bogotá,13-Sep-2022,,Active
+C0132,VALENTINA,Díaz,valentina.díaz13@hotmail.com,,Globex Corp,U.S.A.,Houston,2024-06-16,Director,ACTIVE
+C0331,Daniela,Vargas,daniela.vargas67@acme.com,,vandelay imports,USA,Houston,04/02/2023,,active
+C0521,Daniel,Ramírez,DANIEL.RAMÍREZ48@HOTMAIL.COM,(313) 901-6005,Initech SA,colombia,Bogotá,21/06/2022,Coordinator,Pending
+C0531,PAULA,López,  PAULA.LÓPEZ20@OUTLOOK.COM ,(306) 693-1903,cyberdyne,Spain,Barcelona,12/03/2022,,Inactive 
+C0466,Daniel,Ramírez,daniel.ramírez63@acme.com,,Acme Ltd,ES,Barcelona,10/07/2022,Analyst,active
+C0441,Tomás,Ramírez,TOMÁS.RAMÍREZ9@EMPRESA.CO,,Stark Logistics,Mexico ,CDMX,2022-09-27,Manager,active
+C0211,Mateo,Herrera,mateo.herrera56@outlook.com,301.973.0992,Initech SA,COLOMBIA,,15/03/2024,Director,active
